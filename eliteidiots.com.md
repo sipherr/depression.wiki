@@ -3,9 +3,20 @@ Sports entertainment/merchandising with edgy reality based stunts. Youtube and s
 
 The major risk in this business model is liability of the athletes participating. This can be mitigated with consent forms and solicitations of athletes actively participating (i.e. someone is already at the race track).
 
+# Products and Services
+Elite Idiots will provide engaging sports entertainment within a set of sports (X-games).
+
+- Video Sponsors
+- Advertising (Youtube ads)
+- Merchandise
+- Events
+
+# Market Analysis Summary
+Social media and sports media entertainment is a saturated market and is high risk for failure. The low cost of of starting such a business allows for owners to mitigate significant startup costs.
+
 # Branding
 
-Motorsports - Boats,ATV/UTV,Trucks,Cars, anything with a motor.
+Motorsports - Boats, ATV/UTV, Trucks,Cars, anything with a motor.
 
 Bikes - Mountain,BMX,Street
 
