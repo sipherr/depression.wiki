@@ -6,7 +6,7 @@ The major risk in this business model is liability of the athletes participating
 # Products and Services
 Elite Idiots will provide engaging sports entertainment within a set of sports (X-games).
 
-- Video Sponsors
+- Video Sponsors (Brand deal)
 - Advertising (Youtube ads)
 - Merchandise
 - Events
