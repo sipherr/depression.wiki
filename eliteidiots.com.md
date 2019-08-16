@@ -37,3 +37,6 @@ On the spot.... potential elites get a shot at "prize amount"
 
 Online video submission (Must complete verification and waiver) - potential elites can submit videos after KYC (Know your customer) is completed and user signs agreement.
 
+## Pranks
+Super glue money to the ground...
+
