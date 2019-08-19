@@ -27,19 +27,16 @@ Water - Jetski,Wake,ski etc.
 Sky diving 
 
 # Finances
-Costs are low but likelihood of failure and time invest will be high. The success would be huge.
+Costs of starting the business are low but the likelihood of failure is high and time invest will be significant. 
 
 Finances rely on a "supply and demand" model and bankruptcy is a trend line from pushing your business into poverty.
 
 # Marketing
-
-#
+Social media marketing and a paid advertising avenue will drive traffic to our website www.eliteidiots.com.
 
 # Ideas
 On the spot.... potential elites get a shot at "prize amount"  
 RC Cars... exploding cars? Insane jumps..
-
-
 
 Online video submission (Must complete verification and waiver) - potential elites can submit videos after KYC (Know your customer) is completed and user signs agreement.
 
