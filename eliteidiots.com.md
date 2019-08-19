@@ -27,6 +27,13 @@ Water - Jetski,Wake,ski etc.
 
 Sky diving 
 
+## Colors
+
+
+## Style
+
+## More...
+
 # Finances
 Costs of starting the business are low but the likelihood of failure is high and time invest will be significant. 
 
