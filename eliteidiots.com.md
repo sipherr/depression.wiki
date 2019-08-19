@@ -11,6 +11,7 @@ Elite Idiots will provide engaging sports entertainment within a set of sports (
 - Video Sponsors (Brand deal)
 - Advertising (Youtube ads)
 - Merchandise
+- Live streaming TTS (Yes this can be make serious $$)
 - Events
 
 # Market Analysis Summary
