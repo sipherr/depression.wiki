@@ -27,6 +27,9 @@ Water - Jetski,Wake,ski etc.
 Sky diving 
 
 # Finances
+Costs are low but likelihood of failure and time invest will be high. The success would be huge.
+
+Finances rely on a "supply and demand" model and bankruptcy is a trend line from pushing your business into poverty.
 
 # Marketing
 
