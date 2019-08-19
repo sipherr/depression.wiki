@@ -41,3 +41,8 @@ Online video submission (Must complete verification and waiver) - potential elit
 ## Pranks
 Super glue money to the ground...
 
+# Testing
+Using Galaxt S9+ and Stabalizer to film quality video (shirt mics? wind?)
+
+https://www.staples.ca/products/2862680-en-dji-osmo-mobile-20-smartphone-gimbal-cpzm0000006401?variant=19665547329605&CID=PS%3AGS%3ACA%3A%3Apla-298717193208%3A%3A77052569236%3Apla%3A1721589568&CampaignID=1721589568&gclid=CjwKCAjw7uPqBRBlEiwAYDsr1zCwS8Zj_jaiC34z9rTq1sdthoD9TLIQRrMbk345hUbomvnLbc6LIBoCsSsQAvD_BwE
+
