@@ -1,3 +1,5 @@
+Reading the traditional business plans, they sucked. The general guide lines for a good business is ..... utlimately you want to pay the bills... physical and mental harmony.
+
 # Introduction
 Sports entertainment/merchandising with edgy reality based stunts. Youtube and social media will be the main focus areas to begin with. The cost of entry is low and the onus lies of aggressive talent seeking. The potential for sponsorship from the sports industry players. The media business is difficult to penetrate and will require some unique and captivating content paired with aggressive marketing. 
 
